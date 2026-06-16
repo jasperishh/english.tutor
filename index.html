@@ -1,0 +1,931 @@
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jasp English Tutor รับสอนพิเศษภาษาอังกฤษ</title>
+
+<!-- SEO Meta Tags -->
+<meta name="description" content="รับสอนพิเศษภาษาอังกฤษ Online & On-site โดยครู Jasp — TOEIC 950, ประสบการณ์สอน 5+ ปี สอน TGAT, A-Level, TOEIC, TU-GET, Grammar & Vocab ปรับตามเป้าหมายผู้เรียน">
+<meta name="keywords" content="ติวเตอร์ภาษาอังกฤษ, สอนพิเศษภาษาอังกฤษ, TOEIC, TGAT, A-Level, TU-GET, เรียนภาษาอังกฤษ, ติวอังกฤษ, Jasp English Tutor">
+<meta name="author" content="Jasp English Tutor">
+<meta name="robots" content="index, follow">
+
+<!-- Open Graph / Facebook -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Jasp English Tutor — รับสอนพิเศษภาษาอังกฤษ">
+<meta property="og:description" content="เรียนภาษาอังกฤษเข้าใจง่าย ไม่กดดัน สอนโดยติวเตอร์ TOEIC 950 ประสบการณ์ 5+ ปี ทั้ง Online & On-site">
+<meta property="og:locale" content="th_TH">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Jasp English Tutor — รับสอนพิเศษภาษาอังกฤษ">
+<meta name="twitter:description" content="เรียนภาษาอังกฤษเข้าใจง่าย ไม่กดดัน สอนโดยติวเตอร์ TOEIC 950 ประสบการณ์ 5+ ปี">
+
+<!-- Favicon -->
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><defs><linearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'><stop offset='0%25' style='stop-color:%23007aff'/><stop offset='100%25' style='stop-color:%23af52de'/></linearGradient></defs><circle cx='50' cy='50' r='46' fill='url(%23g)'/><text x='50' y='68' font-size='52' font-weight='bold' fill='white' text-anchor='middle' font-family='Arial'>J</text></svg>">
+
+<!-- Theme Color -->
+<meta name="theme-color" content="#f2f1f6">
+
+<style>
+  :root {
+    --bg: #f2f1f6;
+    --glass-bg: rgba(255, 255, 255, 0.28);
+    --glass-bg-strong: rgba(255, 255, 255, 0.42);
+    --glass-border: rgba(255, 255, 255, 0.55);
+    --glass-shadow: 0 8px 32px rgba(0, 0, 0, 0.05), 0 2px 8px rgba(0, 0, 0, 0.03);
+    --glass-shadow-hover: 0 18px 52px rgba(31, 45, 90, 0.12), 0 4px 12px rgba(0, 0, 0, 0.05);
+    --glass-blur: blur(30px) saturate(200%);
+    --text-primary: #1d1d1f;
+    --text-secondary: #6e6e73;
+    --text-tertiary: #aeaeb2;
+    --accent: #007aff;
+    --tint-blue: rgba(0, 122, 255, 0.06);
+    --tint-green: rgba(52, 199, 89, 0.08);
+    --tint-orange: rgba(255, 149, 0, 0.08);
+    --tint-purple: rgba(175, 82, 222, 0.08);
+    --tint-pink: rgba(255, 45, 85, 0.08);
+    --green: #34c759;
+    --orange: #ff9500;
+    --purple: #af52de;
+    --pink: #ff2d55;
+    --radius-sm: 12px;
+    --radius-md: 20px;
+    --radius-lg: 28px;
+    --radius-xl: 36px;
+  }
+
+  /* DARK THEME */
+  [data-theme="dark"] {
+    --bg: #0e0f13;
+    --glass-bg: rgba(40, 42, 52, 0.5);
+    --glass-bg-strong: rgba(48, 50, 62, 0.7);
+    --glass-border: rgba(255, 255, 255, 0.12);
+    --glass-shadow: 0 8px 32px rgba(0, 0, 0, 0.4), 0 2px 8px rgba(0, 0, 0, 0.3);
+    --glass-shadow-hover: 0 16px 48px rgba(0, 0, 0, 0.5), 0 4px 12px rgba(0, 0, 0, 0.4);
+    --text-primary: #f5f5f7;
+    --text-secondary: #a1a1aa;
+    --text-tertiary: #6b6b73;
+    --accent: #409cff;
+    --tint-blue: rgba(64, 156, 255, 0.12);
+    --tint-green: rgba(52, 199, 89, 0.14);
+    --tint-orange: rgba(255, 159, 10, 0.14);
+    --tint-purple: rgba(191, 90, 242, 0.14);
+    --tint-pink: rgba(255, 55, 95, 0.14);
+  }
+  html { transition: background 0.4s ease; }
+  body, nav, .glass, .price-card, .faq-item, .course-card, .book-card, .cta-card { transition: background 0.4s ease, color 0.3s ease, border-color 0.4s ease; }
+
+  [data-theme="dark"] .mesh-bg {
+    background:
+      radial-gradient(ellipse at 20% 20%, rgba(64, 156, 255, 0.12) 0%, transparent 50%),
+      radial-gradient(ellipse at 80% 10%, rgba(191, 90, 242, 0.1) 0%, transparent 50%),
+      radial-gradient(ellipse at 60% 80%, rgba(52, 199, 89, 0.07) 0%, transparent 50%),
+      radial-gradient(ellipse at 10% 70%, rgba(255, 159, 10, 0.06) 0%, transparent 50%),
+      var(--bg);
+  }
+  [data-theme="dark"] nav { background: rgba(28, 30, 38, 0.45); border-color: rgba(255,255,255,0.12); }
+  [data-theme="dark"] nav.scrolled { background: rgba(28, 30, 38, 0.65); }
+  [data-theme="dark"] .nav-links a:hover { background: rgba(255,255,255,0.08); }
+  [data-theme="dark"] .pricing-tabs { background: rgba(255,255,255,0.06); }
+  [data-theme="dark"] .pricing-tab.active { background: rgba(60,62,74,0.95); color: var(--text-primary); }
+  [data-theme="dark"] .price-card.featured { background: linear-gradient(135deg, rgba(64,156,255,0.14), rgba(191,90,242,0.1)); border-color: rgba(64,156,255,0.3); }
+  [data-theme="dark"] .price-btn-default { background: rgba(255,255,255,0.1); color: var(--text-primary); }
+  [data-theme="dark"] .price-btn-default:hover { background: rgba(255,255,255,0.16); }
+  [data-theme="dark"] .course-tags span { background: rgba(255,255,255,0.08); }
+  [data-theme="dark"] .book-vols span { background: rgba(64,156,255,0.16); color: var(--accent); }
+  [data-theme="dark"] .book-buy.is-placeholder { background: rgba(255,255,255,0.08); }
+  [data-theme="dark"] .credential-item:hover { background: rgba(255,255,255,0.05); }
+  [data-theme="dark"] .faq-question:hover { background: rgba(255,255,255,0.04); }
+  [data-theme="dark"] .cta-card { background: linear-gradient(135deg, rgba(64,156,255,0.14), rgba(191,90,242,0.1), rgba(255,55,95,0.06)); border-color: rgba(64,156,255,0.22); }
+
+  /* Theme toggle button */
+  .theme-toggle {
+    display: flex; align-items: center; justify-content: center;
+    width: 36px; height: 36px; border-radius: 980px;
+    background: rgba(0,0,0,0.04); border: none; cursor: pointer;
+    color: var(--text-primary); transition: background 0.25s, transform 0.25s;
+    flex-shrink: 0;
+  }
+  .theme-toggle:hover { background: rgba(0,0,0,0.08); transform: scale(1.06); }
+  [data-theme="dark"] .theme-toggle { background: rgba(255,255,255,0.08); }
+  [data-theme="dark"] .theme-toggle:hover { background: rgba(255,255,255,0.14); }
+  .theme-toggle svg { width: 18px; height: 18px; }
+  .theme-toggle .icon-sun { display: none; }
+  .theme-toggle .icon-moon { display: block; }
+  [data-theme="dark"] .theme-toggle .icon-sun { display: block; }
+  [data-theme="dark"] .theme-toggle .icon-moon { display: none; }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'SF Pro Display', 'SF Pro Text', 'SF Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', 'Leelawadee UI', 'Sukhumvit Set', Tahoma, sans-serif;
+    background: var(--bg);
+    color: var(--text-primary);
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* Skip to content link for accessibility */
+  .skip-link {
+    position: absolute; top: -100%; left: 50%; transform: translateX(-50%);
+    background: var(--accent); color: white; padding: 0.8rem 1.5rem;
+    border-radius: 0 0 var(--radius-sm) var(--radius-sm);
+    font-weight: 600; font-size: 0.9rem; z-index: 9999;
+    text-decoration: none; transition: top 0.3s;
+  }
+  .skip-link:focus { top: 0; }
+
+  .mesh-bg {
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    z-index: 0;
+    background:
+      radial-gradient(ellipse at 20% 20%, rgba(0, 122, 255, 0.13) 0%, transparent 52%),
+      radial-gradient(ellipse at 80% 10%, rgba(175, 82, 222, 0.12) 0%, transparent 52%),
+      radial-gradient(ellipse at 60% 80%, rgba(52, 199, 89, 0.09) 0%, transparent 52%),
+      radial-gradient(ellipse at 10% 70%, rgba(255, 149, 0, 0.08) 0%, transparent 52%),
+      var(--bg);
+    animation: meshShift 20s ease-in-out infinite alternate;
+  }
+  @keyframes meshShift { 0% { filter: hue-rotate(0deg); } 100% { filter: hue-rotate(8deg); } }
+
+  .page-content { position: relative; z-index: 1; }
+
+  .glass {
+    background: var(--glass-bg);
+    backdrop-filter: var(--glass-blur);
+    -webkit-backdrop-filter: var(--glass-blur);
+    border: 1px solid var(--glass-border);
+    box-shadow: var(--glass-shadow), inset 0 1px 1px rgba(255,255,255,0.9), inset 0 0 0 0.5px rgba(255,255,255,0.25), inset 0 -1px 1px rgba(0,0,0,0.02);
+  }
+
+  /* NAV */
+  nav {
+    position: fixed; top: 12px; left: 50%; transform: translateX(-50%);
+    z-index: 100; padding: 0.55rem 1.6rem;
+    display: flex; align-items: center; gap: 1.6rem;
+    white-space: nowrap; max-width: calc(100vw - 24px);
+    border-radius: 980px;
+    background: rgba(255,255,255,0.28);
+    backdrop-filter: blur(28px) saturate(180%);
+    -webkit-backdrop-filter: blur(28px) saturate(180%);
+    border: 1px solid rgba(255,255,255,0.45);
+    box-shadow: 0 4px 24px rgba(0,0,0,0.05), 0 1px 4px rgba(0,0,0,0.03), inset 0 1px 1px rgba(255,255,255,0.6);
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  nav.scrolled { box-shadow: 0 8px 32px rgba(0,0,0,0.08); background: rgba(255,255,255,0.42); }
+
+  .nav-logo { font-weight: 700; font-size: 1.05rem; color: var(--text-primary); text-decoration: none; padding: 0.35rem 0.7rem; letter-spacing: -0.02em; }
+  .nav-links { display: flex; align-items: center; gap: 0.15rem; flex-wrap: nowrap; }
+  .nav-links a { text-decoration: none; color: var(--text-secondary); font-weight: 500; font-size: 0.82rem; padding: 0.4rem 0.75rem; border-radius: 980px; transition: all 0.25s; }
+  .nav-links a:hover, .nav-links a:focus-visible { color: var(--text-primary); background: rgba(0,0,0,0.04); }
+  .nav-cta { background: var(--accent) !important; color: white !important; font-weight: 600 !important; margin-left: 0.3rem; transition: all 0.3s !important; }
+  .nav-cta:hover, .nav-cta:focus-visible { background: #0066d6 !important; transform: scale(1.03); box-shadow: 0 4px 16px rgba(0,122,255,0.3) !important; }
+
+  /* Hamburger Toggle with Animation */
+  .nav-toggle {
+    display: none; background: none; border: none; cursor: pointer;
+    padding: 0.5rem; width: 36px; height: 36px;
+    position: relative; border-radius: 8px;
+    transition: background 0.2s;
+  }
+  .nav-toggle:hover { background: rgba(0,0,0,0.04); }
+  .nav-toggle:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .nav-toggle span {
+    display: block; width: 18px; height: 1.8px;
+    background: var(--text-primary); border-radius: 2px;
+    position: absolute; left: 50%; transform: translateX(-50%);
+    transition: all 0.35s cubic-bezier(0.68, -0.55, 0.27, 1.55);
+  }
+  .nav-toggle span:nth-child(1) { top: 10px; }
+  .nav-toggle span:nth-child(2) { top: 17px; }
+  .nav-toggle span:nth-child(3) { top: 24px; }
+  .nav-toggle.active span:nth-child(1) { top: 17px; transform: translateX(-50%) rotate(45deg); }
+  .nav-toggle.active span:nth-child(2) { opacity: 0; transform: translateX(-50%) scaleX(0); }
+  .nav-toggle.active span:nth-child(3) { top: 17px; transform: translateX(-50%) rotate(-45deg); }
+
+  /* HERO */
+  .hero { min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 7rem 1.5rem 4rem; text-align: center; }
+  .hero-inner { max-width: 820px; }
+  .hero-badge { display: inline-flex; align-items: center; gap: 0.4rem; padding: 0.4rem 1rem; border-radius: 980px; font-size: 0.8rem; font-weight: 600; margin-bottom: 1.8rem; animation: fadeInUp 0.7s ease both; }
+  .hero h1 { font-size: clamp(2.8rem, 6.5vw, 4.5rem); font-weight: 700; line-height: 1.2; letter-spacing: -0.04em; margin-bottom: 1.2rem; animation: fadeInUp 0.7s ease 0.1s both; }
+  .hero h1 .gradient-text { background: linear-gradient(135deg, #007aff, #5856d6, #af52de, #007aff); background-size: 300% 100%; -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; animation: gradientShift 6s ease infinite; }
+  @keyframes gradientShift { 0% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } 100% { background-position: 0% 50%; } }
+  .hero-desc { font-size: 1.15rem; line-height: 1.7; color: var(--text-secondary); max-width: 560px; margin: 0 auto 2.2rem; font-weight: 400; animation: fadeInUp 0.7s ease 0.2s both; }
+  .hero-actions { display: flex; gap: 0.8rem; justify-content: center; flex-wrap: wrap; animation: fadeInUp 0.7s ease 0.3s both; }
+
+  .btn-primary { display: inline-flex; align-items: center; gap: 0.5rem; background: var(--accent); color: white; padding: 0.85rem 1.8rem; border-radius: 980px; text-decoration: none; font-weight: 600; font-size: 0.92rem; transition: all 0.3s; border: none; cursor: pointer; }
+  .btn-primary:hover, .btn-primary:focus-visible { transform: translateY(-2px) scale(1.02); box-shadow: 0 8px 24px rgba(0,122,255,0.3); }
+  .btn-glass { display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.85rem 1.8rem; border-radius: 980px; text-decoration: none; font-weight: 600; font-size: 0.92rem; color: var(--text-primary); transition: all 0.3s; background: rgba(255,255,255,0.32); backdrop-filter: blur(24px) saturate(180%); -webkit-backdrop-filter: blur(24px) saturate(180%); border: 1px solid rgba(255,255,255,0.5); box-shadow: 0 2px 8px rgba(0,0,0,0.04), inset 0 1px 1px rgba(255,255,255,0.7); }
+  .btn-glass:hover, .btn-glass:focus-visible { transform: translateY(-2px); box-shadow: var(--glass-shadow-hover); background: rgba(255,255,255,0.7); }
+
+  .hero-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.8rem; margin-top: 3.5rem; animation: fadeInUp 0.7s ease 0.45s both; }
+  .hero-stat { padding: 1.4rem 1rem; border-radius: var(--radius-lg); text-align: center; transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1); display: flex; flex-direction: column; align-items: center; gap: 0.35rem; }
+  .hero-stat:hover { transform: translateY(-4px) scale(1.02); box-shadow: var(--glass-shadow-hover); }
+  .hero-stat-icon { width: 38px; height: 38px; border-radius: var(--radius-sm); display: flex; align-items: center; justify-content: center; font-size: 1.15rem; margin-bottom: 0.15rem; }
+  .hero-stat-label { font-size: 0.72rem; color: var(--text-secondary); font-weight: 500; line-height: 1.3; }
+  .hero-stat-number { font-size: 1.55rem; font-weight: 700; letter-spacing: -0.03em; line-height: 1; }
+  .stat-blue .hero-stat-icon { background: var(--tint-blue); } .stat-blue .hero-stat-number { color: var(--accent); }
+  .stat-green .hero-stat-icon { background: var(--tint-green); } .stat-green .hero-stat-number { color: var(--green); }
+  .stat-purple .hero-stat-icon { background: var(--tint-purple); } .stat-purple .hero-stat-number { color: var(--purple); }
+  .stat-orange .hero-stat-icon { background: var(--tint-orange); } .stat-orange .hero-stat-number { color: var(--orange); }
+
+  /* SECTIONS */
+  section { padding: 5rem 1.5rem; }
+  .section-label { font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: var(--accent); margin-bottom: 0.6rem; }
+  .section-title { font-size: clamp(1.8rem, 4vw, 2.5rem); font-weight: 700; letter-spacing: -0.03em; margin-bottom: 0.6rem; line-height: 1.15; }
+  .section-desc { font-size: 1rem; color: var(--text-secondary); max-width: 500px; line-height: 1.65; }
+  .section-header { text-align: center; margin-bottom: 3rem; }
+  .section-header .section-desc { margin: 0.5rem auto 0; }
+
+  /* ABOUT */
+  .about-inner { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1.3fr; gap: 3rem; align-items: center; }
+  .about-inner-single { grid-template-columns: 1fr; max-width: 760px; }
+  .about-inner-single .section-desc { max-width: 100%; word-break: break-word; overflow-wrap: anywhere; line-break: loose; }
+  .about-card { border-radius: var(--radius-xl); padding: 2.5rem; position: relative; overflow: hidden; }
+  .about-photo { border-radius: var(--radius-xl); overflow: hidden; position: relative; aspect-ratio: 4 / 5; }
+  .about-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .about-photo-ph {
+    display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.5rem;
+    width: 100%; height: 100%; text-align: center; padding: 2rem;
+    background:
+      radial-gradient(circle at 35% 30%, rgba(0,122,255,0.14), transparent 55%),
+      radial-gradient(circle at 70% 75%, rgba(175,82,222,0.12), transparent 55%);
+    color: var(--text-secondary);
+  }
+  .about-photo-ph .ph-icon { font-size: 3rem; }
+  .about-photo-ph .ph-text { font-size: 1.05rem; font-weight: 700; color: var(--text-primary); }
+  .about-photo-ph .ph-hint { font-size: 0.78rem; color: var(--text-tertiary); }
+  .about-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px; background: linear-gradient(90deg, var(--accent), var(--purple), var(--pink)); border-radius: 3px 3px 0 0; }
+  .about-quote-mark { font-size: 4rem; line-height: 1; background: linear-gradient(135deg, var(--accent), var(--purple)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; font-weight: 800; opacity: 0.4; }
+  .about-quote-text { font-size: 1.2rem; font-weight: 500; line-height: 1.7; margin: 0.5rem 0 1.2rem; }
+  .about-quote-author { font-size: 0.85rem; color: var(--text-secondary); font-weight: 500; }
+  .credential-list { list-style: none; margin-top: 1.5rem; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.8rem; }
+  .credential-item { display: flex; align-items: center; gap: 1rem; padding: 1.2rem; border-radius: var(--radius-md); margin-bottom: 0; transition: all 0.3s; background: var(--glass-bg); backdrop-filter: var(--glass-blur); -webkit-backdrop-filter: var(--glass-blur); border: 1px solid var(--glass-border); box-shadow: var(--glass-shadow), inset 0 1px 1px rgba(255,255,255,0.9); height: 100%; }
+  .credential-item:hover { transform: translateY(-4px); box-shadow: var(--glass-shadow-hover); }
+  @media (max-width: 600px) { .credential-list { grid-template-columns: 1fr; } }
+  .cred-icon { width: 44px; height: 44px; min-width: 44px; border-radius: var(--radius-sm); display: flex; align-items: center; justify-content: center; font-size: 1.15rem; }
+  .ci-1 { background: var(--tint-blue); } .ci-2 { background: var(--tint-orange); } .ci-3 { background: var(--tint-green); } .ci-4 { background: var(--tint-purple); }
+  .cred-text h4 { font-weight: 600; font-size: 0.92rem; }
+  .cred-text p { font-size: 0.82rem; color: var(--text-secondary); margin-top: 0.1rem; }
+
+  /* COURSES */
+  .courses-grid { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1rem; }
+  .course-card { border-radius: var(--radius-lg); padding: 1.8rem; transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1); cursor: default; }
+  .course-card:hover { transform: translateY(-6px) scale(1.01); box-shadow: var(--glass-shadow-hover); }
+  .course-tag { display: inline-block; padding: 0.25rem 0.65rem; border-radius: 980px; font-size: 0.68rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 1rem; }
+  .tag-exam { background: rgba(255,149,0,0.1); color: var(--orange); }
+  .tag-skill { background: rgba(52,199,89,0.1); color: var(--green); }
+  .tag-custom { background: rgba(175,82,222,0.1); color: var(--purple); }
+  .course-emoji { font-size: 2rem; margin-bottom: 0.8rem; }
+  .course-card h3 { font-size: 1.2rem; font-weight: 700; letter-spacing: -0.02em; margin-bottom: 0.5rem; }
+  .course-card p { font-size: 0.88rem; color: var(--text-secondary); line-height: 1.6; margin-bottom: 1rem; }
+  .course-tags { display: flex; flex-wrap: wrap; gap: 0.35rem; }
+  .course-tags span { font-size: 0.72rem; padding: 0.2rem 0.6rem; border-radius: 980px; background: rgba(0,0,0,0.04); color: var(--text-secondary); font-weight: 500; }
+
+  /* BOOKS */
+  .books { background: linear-gradient(180deg, rgba(0,122,255,0.025), transparent); }
+  .books-grid { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 1rem; }
+  @media (max-width: 1000px) { .books-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+  .book-card { border-radius: var(--radius-lg); padding: 1.6rem; transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1); display: flex; flex-direction: column; gap: 0.9rem; }
+  .book-card:hover { transform: translateY(-6px); box-shadow: var(--glass-shadow-hover); }
+  .book-cover {
+    width: 100%; aspect-ratio: 3 / 4; border-radius: var(--radius-md);
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    text-align: center; padding: 1.2rem; gap: 0.5rem;
+    color: white; position: relative; overflow: hidden;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.14);
+  }
+  .book-cover::after { content: ''; position: absolute; top: 0; left: 14px; bottom: 0; width: 4px; background: rgba(255,255,255,0.18); }
+  .book-cover .bc-series { font-size: 0.66rem; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; opacity: 0.85; }
+  .book-cover .bc-title { font-size: 1.12rem; font-weight: 800; line-height: 1.2; letter-spacing: -0.02em; }
+  .book-cover .bc-sub { font-size: 0.78rem; font-weight: 500; opacity: 0.92; line-height: 1.4; }
+  .bcov-blue { background: linear-gradient(150deg, #007aff, #5856d6); }
+  .bcov-purple { background: linear-gradient(150deg, #af52de, #6d28d9); }
+  .bcov-orange { background: linear-gradient(150deg, #ff9500, #ff5e3a); }
+  .bcov-green { background: linear-gradient(150deg, #34c759, #0a8f57); }
+  .bcov-pink { background: linear-gradient(150deg, #ff2d55, #c026d3); }
+  .bcov-teal { background: linear-gradient(150deg, #00c2c7, #0077b6); }
+  .bcov-dark { background: linear-gradient(150deg, #1d1d1f, #3a3a45); }
+  .book-meta h4 { font-size: 0.92rem; font-weight: 700; line-height: 1.35; }
+  .book-meta p { font-size: 0.78rem; color: var(--text-secondary); margin-top: 0.25rem; line-height: 1.5; }
+  .book-vols { display: flex; flex-wrap: wrap; gap: 0.3rem; margin-top: 0.55rem; }
+  .book-vols span { font-size: 0.68rem; font-weight: 600; padding: 0.15rem 0.5rem; border-radius: 980px; background: rgba(0,122,255,0.08); color: var(--accent); }
+  .book-meta { flex: 1; }
+  .book-buy {
+    display: inline-flex; align-items: center; justify-content: center; gap: 0.4rem;
+    margin-top: auto; padding: 0.6rem 1rem; border-radius: var(--radius-sm);
+    background: var(--accent); color: white; text-decoration: none;
+    font-size: 0.82rem; font-weight: 600; transition: all 0.25s;
+  }
+  .book-buy:hover, .book-buy:focus-visible { background: #0066d6; box-shadow: 0 6px 18px rgba(0,122,255,0.3); transform: translateY(-1px); }
+  .book-buy.is-placeholder { background: rgba(0,0,0,0.05); color: var(--text-tertiary); cursor: default; }
+  .book-buy.is-placeholder:hover { background: rgba(0,0,0,0.05); box-shadow: none; transform: none; }
+  .books-note { max-width: 700px; margin: 2.2rem auto 0; text-align: center; font-size: 0.82rem; color: var(--text-tertiary); line-height: 1.6; }
+
+  /* PRICING */
+  .pricing-inner { max-width: 1100px; margin: 0 auto; }
+  .pricing-tabs { display: flex; justify-content: center; gap: 0.3rem; margin-bottom: 2.5rem; padding: 0.3rem; border-radius: 980px; width: fit-content; margin-left: auto; margin-right: auto; background: rgba(0,0,0,0.04); }
+  .pricing-tab { padding: 0.55rem 1.3rem; border-radius: 980px; font-size: 0.85rem; font-weight: 600; color: var(--text-secondary); cursor: pointer; transition: all 0.3s; border: none; background: transparent; font-family: inherit; }
+  .pricing-tab.active { background: white; color: var(--text-primary); box-shadow: 0 2px 8px rgba(0,0,0,0.06); }
+  .pricing-tab:hover:not(.active) { color: var(--text-primary); }
+  .pricing-tab:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .pricing-panel { display: none; } .pricing-panel.active { display: block; }
+  .pricing-grid { display: grid; gap: 1rem; }
+  .pricing-grid-2 { grid-template-columns: repeat(2, 1fr); max-width: 750px; margin: 0 auto; }
+  .pricing-grid-3 { grid-template-columns: repeat(3, 1fr); }
+  .price-card { border-radius: var(--radius-lg); padding: 2rem; transition: all 0.35s; position: relative; }
+  .price-card:hover { transform: translateY(-4px); box-shadow: var(--glass-shadow-hover); }
+  .price-card.featured { background: linear-gradient(135deg, rgba(0,122,255,0.06), rgba(175,82,222,0.04)); border-color: rgba(0,122,255,0.2); backdrop-filter: var(--glass-blur); -webkit-backdrop-filter: var(--glass-blur); border: 1px solid rgba(0,122,255,0.15); box-shadow: var(--glass-shadow), inset 0 1px 1px rgba(255,255,255,0.8); }
+  .price-badge { position: absolute; top: -10px; right: 20px; background: linear-gradient(135deg, var(--accent), var(--purple)); color: white; font-size: 0.68rem; font-weight: 700; padding: 0.25rem 0.8rem; border-radius: 980px; }
+  .price-card h3 { font-size: 1.05rem; font-weight: 700; margin-bottom: 0.2rem; }
+  .price-sub { font-size: 0.82rem; color: var(--text-secondary); margin-bottom: 1.2rem; }
+  .price-amount { font-size: 2.2rem; font-weight: 800; letter-spacing: -0.04em; line-height: 1; margin-bottom: 0.15rem; }
+  .price-amount .unit { font-size: 0.85rem; font-weight: 500; color: var(--text-secondary); }
+  .price-note { font-size: 0.78rem; color: var(--text-tertiary); margin-bottom: 1.3rem; }
+  .price-features { list-style: none; margin-bottom: 1.5rem; }
+  .price-features li { font-size: 0.85rem; color: var(--text-secondary); padding: 0.4rem 0; display: flex; align-items: center; gap: 0.5rem; }
+  .price-features li::before { content: '✓'; font-weight: 700; color: var(--green); font-size: 0.8rem; }
+  .price-btn { display: block; width: 100%; text-align: center; padding: 0.75rem; border-radius: var(--radius-sm); text-decoration: none; font-weight: 600; font-size: 0.88rem; transition: all 0.3s; border: none; cursor: pointer; font-family: inherit; }
+  .price-btn-default { background: rgba(0,0,0,0.06); color: var(--text-primary); }
+  .price-btn-default:hover { background: rgba(0,0,0,0.1); }
+  .price-btn-accent { background: var(--accent); color: white; }
+  .price-btn-accent:hover { box-shadow: 0 6px 20px rgba(0,122,255,0.3); }
+
+  /* FAQ */
+  .faq-inner { max-width: 980px; margin: 0 auto; }
+  .faq-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: repeat(3, auto); grid-auto-flow: column; gap: 0.6rem; align-items: start; }
+  @media (max-width: 720px) { .faq-grid { grid-template-columns: 1fr; grid-template-rows: none; grid-auto-flow: row; } }
+  .faq-item {
+    border-radius: var(--radius-md); margin-bottom: 0.6rem;
+    overflow: hidden; transition: all 0.3s;
+  }
+  .faq-item:hover { box-shadow: var(--glass-shadow-hover); }
+  .faq-question {
+    width: 100%; padding: 1.2rem 1.5rem;
+    display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+    background: transparent; border: none; cursor: pointer;
+    font-family: inherit; font-size: 0.95rem; font-weight: 600;
+    color: var(--text-primary); text-align: left;
+    transition: all 0.2s;
+  }
+  .faq-question:hover { background: rgba(0,0,0,0.02); }
+  .faq-question:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; border-radius: var(--radius-md); }
+  .faq-chevron {
+    width: 20px; height: 20px; min-width: 20px;
+    display: flex; align-items: center; justify-content: center;
+    transition: transform 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+    color: var(--text-tertiary); font-size: 0.85rem;
+  }
+  .faq-item.open .faq-chevron { transform: rotate(180deg); color: var(--accent); }
+  .faq-answer {
+    max-height: 0; overflow: hidden;
+    transition: max-height 0.4s cubic-bezier(0.4, 0, 0.2, 1), padding 0.3s;
+  }
+  .faq-item.open .faq-answer { max-height: 300px; }
+  .faq-answer-inner {
+    padding: 0 1.5rem 1.3rem;
+    font-size: 0.88rem; line-height: 1.7;
+    color: var(--text-secondary);
+  }
+
+  /* LOCATION */
+  .location-inner { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; align-items: stretch; }
+  .location-options { display: flex; flex-direction: column; gap: 0.8rem; margin-top: 1.8rem; }
+  .loc-option { display: flex; align-items: center; gap: 0.8rem; padding: 1rem 1.2rem; border-radius: var(--radius-md); transition: all 0.3s; }
+  .loc-option:hover { box-shadow: var(--glass-shadow-hover); transform: translateX(4px); }
+  .loc-icon { width: 42px; height: 42px; min-width: 42px; border-radius: var(--radius-sm); display: flex; align-items: center; justify-content: center; font-size: 1.15rem; }
+  .li-online { background: var(--tint-green); } .li-onsite { background: var(--tint-blue); } .li-bts { background: var(--tint-orange); }
+  .loc-text h4 { font-size: 0.9rem; font-weight: 600; }
+  .loc-text p { font-size: 0.8rem; color: var(--text-secondary); margin-top: 0.1rem; }
+  .location-map-container { border-radius: var(--radius-xl); overflow: hidden; min-height: 380px; background: rgba(255,255,255,0.28); backdrop-filter: var(--glass-blur); border: 1px solid var(--glass-border); box-shadow: var(--glass-shadow); }
+  .map-link {
+    position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center;
+    gap: 0.9rem; width: 100%; min-height: 380px; height: 100%; text-decoration: none; color: var(--text-primary);
+    text-align: center; padding: 2rem; overflow: hidden; transition: transform 0.4s ease;
+    background:
+      radial-gradient(circle at 30% 30%, rgba(0,122,255,0.12), transparent 45%),
+      radial-gradient(circle at 75% 70%, rgba(175,82,222,0.1), transparent 45%);
+  }
+  .map-link::before {
+    content: ''; position: absolute; inset: 0; opacity: 0.5; pointer-events: none;
+    background-image:
+      linear-gradient(rgba(120,130,150,0.18) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(120,130,150,0.18) 1px, transparent 1px);
+    background-size: 38px 38px;
+    -webkit-mask-image: radial-gradient(circle at center, #000 60%, transparent 100%);
+    mask-image: radial-gradient(circle at center, #000 60%, transparent 100%);
+  }
+  .map-link > * { position: relative; z-index: 1; }
+  .map-link:hover { transform: scale(1.01); }
+  .map-pin { font-size: 2.6rem; filter: drop-shadow(0 6px 10px rgba(0,0,0,0.18)); animation: pinBob 2.4s ease-in-out infinite; }
+  @keyframes pinBob { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
+  .map-link h4 { font-size: 1.15rem; font-weight: 700; }
+  .map-link p { font-size: 0.85rem; color: var(--text-secondary); max-width: 280px; }
+  .map-link .map-cta { margin-top: 0.4rem; display: inline-flex; align-items: center; gap: 0.4rem; padding: 0.6rem 1.3rem; border-radius: 980px; background: var(--accent); color: #fff; font-size: 0.85rem; font-weight: 600; }
+  .location-map-container iframe { width: 100%; height: 100%; min-height: 380px; border: none; display: block; }
+
+  /* CTA */
+  .cta { padding: 5rem 1.5rem 7rem; }
+  .cta-card { max-width: 800px; margin: 0 auto; border-radius: var(--radius-xl); padding: 3.5rem 2.5rem; text-align: center; position: relative; overflow: hidden; background: linear-gradient(135deg, rgba(0,122,255,0.08), rgba(175,82,222,0.06), rgba(255,45,85,0.04)); backdrop-filter: var(--glass-blur); border: 1px solid rgba(0,122,255,0.12); box-shadow: 0 8px 40px rgba(0,122,255,0.06), var(--glass-shadow); }
+  .cta-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px; background: linear-gradient(90deg, var(--accent), var(--purple), var(--pink), var(--orange)); }
+  .cta-title { font-size: clamp(1.6rem, 3.5vw, 2.2rem); font-weight: 700; letter-spacing: -0.03em; margin-bottom: 0.8rem; }
+  .cta-desc { font-size: 1rem; color: var(--text-secondary); line-height: 1.65; margin-bottom: 2rem; max-width: 480px; margin-left: auto; margin-right: auto; }
+  .cta-buttons { display: flex; gap: 0.8rem; justify-content: center; flex-wrap: wrap; }
+  .btn-line { display: inline-flex; align-items: center; gap: 0.5rem; background: #06C755; color: white; padding: 0.85rem 1.8rem; border-radius: 980px; text-decoration: none; font-weight: 700; font-size: 0.92rem; transition: all 0.3s; }
+  .btn-line:hover, .btn-line:focus-visible { transform: translateY(-2px) scale(1.02); box-shadow: 0 8px 24px rgba(6,199,85,0.3); }
+  .contact-methods { display: flex; gap: 1.4rem; justify-content: center; flex-wrap: wrap; margin-top: 1.4rem; font-size: 0.88rem; color: var(--text-secondary); font-weight: 500; }
+  .contact-methods a, .contact-methods span { display: inline-flex; align-items: center; gap: 0.45rem; color: var(--text-secondary); text-decoration: none; transition: color 0.2s; }
+  .contact-methods a:hover { color: var(--accent); }
+  .contact-methods strong { color: var(--text-secondary); font-weight: 500; }
+  .contact-methods svg { width: 16px; height: 16px; flex-shrink: 0; }
+  .contact-methods .line-mark { width: 28px; height: 16.8px; }
+
+  footer { text-align: center; padding: 2rem 1.5rem 5rem; font-size: 0.8rem; color: var(--text-tertiary); font-weight: 500; }
+
+  @keyframes fadeInUp { from { opacity: 0; transform: translateY(25px); } to { opacity: 1; transform: translateY(0); } }
+  .reveal { opacity: 0; transform: translateY(30px); transition: all 0.7s cubic-bezier(0.23, 1, 0.32, 1); }
+  .reveal.visible { opacity: 1; transform: translateY(0); }
+
+  /* Glowing hero badge */
+  .hero-badge { position: relative; animation: fadeInUp 0.7s ease both, badgeGlow 2.4s ease-in-out 0.7s infinite; }
+  @keyframes badgeGlow {
+    0%, 100% { box-shadow: 0 0 0 rgba(0,122,255,0), var(--glass-shadow); }
+    50% { box-shadow: 0 0 22px rgba(88,86,214,0.55), 0 0 8px rgba(0,122,255,0.45), var(--glass-shadow); }
+  }
+
+  /* CTA glow pulse */
+  .btn-line { animation: glowPulse 2.6s ease-in-out infinite; }
+  @keyframes glowPulse {
+    0%, 100% { box-shadow: 0 4px 14px rgba(6,199,85,0.25); }
+    50% { box-shadow: 0 6px 26px rgba(6,199,85,0.5); }
+  }
+  .btn-line:hover { animation: none; }
+
+  /* Stat icon bounce on hover */
+  .hero-stat:hover .hero-stat-icon { animation: iconPop 0.5s ease; }
+  @keyframes iconPop { 0% { transform: scale(1); } 40% { transform: scale(1.22) rotate(-6deg); } 100% { transform: scale(1); } }
+
+  /* Book cover shine sweep on hover */
+  .book-cover { position: relative; }
+  .book-cover::before {
+    content: ''; position: absolute; top: 0; left: -120%; width: 60%; height: 100%;
+    background: linear-gradient(100deg, transparent, rgba(255,255,255,0.45), transparent);
+    transform: skewX(-18deg); transition: none; pointer-events: none; z-index: 2;
+  }
+  .book-card:hover .book-cover::before { animation: shineSweep 0.85s ease; }
+  @keyframes shineSweep { from { left: -120%; } to { left: 160%; } }
+
+  @media (prefers-reduced-motion: reduce) {
+    .hero h1 .gradient-text, .hero-badge, .btn-line { animation: none !important; }
+  }
+
+  /* Focus visible styles for accessibility */
+  *:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+  a:focus:not(:focus-visible), button:focus:not(:focus-visible) { outline: none; }
+
+  @media (max-width: 900px) {
+    .hero-stats { grid-template-columns: repeat(2, 1fr); }
+    .about-inner, .location-inner { grid-template-columns: 1fr; }
+    .about-card, .about-photo { max-width: 480px; margin: 0 auto; }
+    .location-map-container { min-height: 300px; }
+    .pricing-grid-3, .pricing-grid-2 { grid-template-columns: 1fr; max-width: 400px; margin: 0 auto; }
+    .nav-links { display: none; }
+    .nav-toggle { display: block; }
+    .nav-links.open {
+      display: flex; flex-direction: column;
+      position: absolute; top: calc(100% + 8px); left: 0; right: 0;
+      background: rgba(255,255,255,0.85); backdrop-filter: blur(40px);
+      padding: 1rem; border-radius: var(--radius-md);
+      border: 1px solid var(--glass-border); box-shadow: var(--glass-shadow);
+      gap: 0.3rem;
+      animation: fadeInUp 0.3s ease both;
+    }
+    .pricing-tabs { flex-wrap: wrap; border-radius: var(--radius-md); }
+  }
+  @media (max-width: 600px) {
+    section { padding: 3.5rem 1.25rem; }
+    .glass, .price-card.featured, .location-map-container, .cta-card, nav { backdrop-filter: blur(18px) saturate(180%); -webkit-backdrop-filter: blur(18px) saturate(180%); }
+    .hero { padding: 6rem 1.25rem 3rem; min-height: auto; }
+    .hero h1 { font-size: clamp(2.1rem, 9vw, 2.9rem); line-height: 1.5; }
+    .hero-desc { font-size: 1rem; }
+    .hero-desc br { display: none; }
+    .hero-stats { grid-template-columns: repeat(2, 1fr); gap: 0.6rem; margin-top: 2.5rem; }
+    .hero-stat { padding: 1.1rem 0.8rem; }
+    .hero-stat-number { font-size: 1.35rem; }
+    .section-title { font-size: clamp(1.6rem, 6vw, 2rem); }
+    .section-header { margin-bottom: 2rem; }
+    .about-card { padding: 2rem 1.5rem; }
+    .about-quote-text { font-size: 1.08rem; }
+    .courses-grid { grid-template-columns: 1fr; }
+    .books-grid { grid-template-columns: repeat(2, 1fr); gap: 0.7rem; }
+    .book-cover .bc-title { font-size: 0.95rem; }
+    .book-cover { padding: 0.9rem; }
+    .book-card { padding: 1.1rem; }
+    .price-card { padding: 1.6rem; }
+    .faq-question { font-size: 0.9rem; padding: 1rem 1.2rem; }
+    .cta-card { padding: 2.5rem 1.5rem; }
+    .cta-desc br { display: none; }
+    .cta-buttons { flex-direction: column; align-items: stretch; }
+    .cta-buttons .btn-line, .cta-buttons .btn-glass { justify-content: center; }
+    .contact-methods { gap: 1rem 1.2rem; }
+    nav { left: 12px; right: 12px; transform: none; justify-content: space-between; gap: 0.5rem; }
+    .location-map-container, .location-map-container iframe { min-height: 280px; }
+  }
+  @media (max-width: 400px) {
+    .hero-stats { grid-template-columns: 1fr 1fr; }
+    .books-grid { grid-template-columns: 1fr; }
+    .hero h1 { font-size: 1.95rem; }
+  }
+
+  @media print {
+    nav, .nav-toggle, .skip-link, .mesh-bg { display: none !important; }
+    body { background: white; }
+    section { padding: 1.5rem 1rem; page-break-inside: avoid; }
+    .reveal { opacity: 1 !important; transform: none !important; }
+    .faq-answer { max-height: none !important; }
+    .pricing-panel { display: block !important; }
+  }
+</style>
+</head>
+<body>
+
+<!-- Skip to content for accessibility -->
+<a href="#main-content" class="skip-link">ข้ามไปยังเนื้อหาหลัก</a>
+
+<div class="mesh-bg" aria-hidden="true"></div>
+<div class="page-content">
+
+<!-- NAV -->
+<nav id="navbar" role="navigation" aria-label="เมนูหลัก">
+  <a href="#" class="nav-logo" aria-label="Jasp English Tutor หน้าแรก">Jasp.</a>
+  <div class="nav-links" id="navLinks" role="menubar">
+    <a href="#about" role="menuitem">เกี่ยวกับ</a>
+    <a href="#books" role="menuitem">ผลงานหนังสือ</a>
+    <a href="#courses" role="menuitem">คอร์สเรียน</a>
+    <a href="#pricing" role="menuitem">ค่าเรียน</a>
+    <a href="#location" role="menuitem">สถานที่</a>
+    <a href="#faq" role="menuitem">FAQ</a>
+    <a href="#contact" class="nav-cta" role="menuitem">ติดต่อเรา</a>
+  </div>
+  <button class="theme-toggle" id="themeToggle" aria-label="สลับโหมดสว่าง/มืด" title="สลับโหมดสว่าง/มืด">
+    <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+    <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+  </button>
+  <button class="nav-toggle" id="navToggle" aria-label="เปิดปิดเมนู" aria-expanded="false" aria-controls="navLinks">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- HERO -->
+<main id="main-content">
+<section class="hero" id="hero" aria-label="ส่วนหัวเว็บไซต์">
+  <div class="hero-inner">
+    <div class="hero-badge glass" role="status">🇬🇧 Glow Up Your English 🇺🇸</div>
+    <h1>เรียนภาษาอังกฤษ<br><span class="gradient-text">เข้าใจง่าย ใช้ได้จริง</span></h1>
+    <p class="hero-desc">โดยติวเตอร์ใจดี คุยง่าย สอนสนุก พร้อมปรับเนื้อหาให้ตรงใจ 🫰<br>ไม่ว่าจะปูพื้นฐานให้แน่น หรือติวสอบอัปคะแนน ก็เอาอยู่</p>
+    <div class="hero-actions">
+      <a href="https://line.me/ti/p/~jasp.engtutor" class="btn-primary" target="_blank" rel="noopener noreferrer" aria-label="แอดไลน์สอบถามข้อมูล">💬 แอดไลน์สอบถาม</a>
+      <a href="#courses" class="btn-glass">ดูคอร์สเรียน →</a>
+    </div>
+    <div class="hero-stats" role="list" aria-label="สถิติสำคัญ">
+      <div class="hero-stat glass stat-blue" role="listitem"><div class="hero-stat-icon" aria-hidden="true">🏆</div><div class="hero-stat-label">TOEIC Score</div><div class="hero-stat-number" aria-label="คะแนน TOEIC 950">950</div></div>
+      <div class="hero-stat glass stat-green" role="listitem"><div class="hero-stat-icon" aria-hidden="true">📚</div><div class="hero-stat-label">ประสบการณ์สอน</div><div class="hero-stat-number" aria-label="ประสบการณ์สอน 5 ปีขึ้นไป">5 ปี+</div></div>
+      <div class="hero-stat glass stat-purple" role="listitem"><div class="hero-stat-icon" aria-hidden="true">✍️</div><div class="hero-stat-label">เขียนหนังสือมาแล้ว</div><div class="hero-stat-number" aria-label="เขียนหนังสือมากกว่า 20 เล่ม">20 เล่ม+</div></div>
+      <div class="hero-stat glass stat-orange" role="listitem"><div class="hero-stat-icon" aria-hidden="true">🎓</div><div class="hero-stat-label">จบอักษรฯ เอกอังกฤษ</div><div class="hero-stat-number" aria-label="จบการศึกษาด้วยเกียรตินิยม">เกียรตินิยม</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" aria-label="เกี่ยวกับ Jasp">
+  <div class="about-inner about-inner-single">
+    <div class="reveal">
+      <div class="section-label">About</div>
+      <h2 class="section-title">ประวัติและประสบการณ์</h2>
+      <p class="section-desc">ด้วยประสบการณ์ทั้งด้านการสอนและการออกข้อสอบ ผมพร้อมแชร์ทริคเด็ดให้ทุกคนเก่งอังกฤษขึ้นได้แน่นอน</p>
+      <ul class="credential-list">
+        <li class="credential-item"><div class="cred-icon ci-1" aria-hidden="true">🎓</div><div class="cred-text"><h4>จบการศึกษาด้วยเกียรตินิยม</h4><p>คณะอักษรศาสตร์ เอกภาษาอังกฤษ</p></div></li>
+        <li class="credential-item"><div class="cred-icon ci-2" aria-hidden="true">🏆</div><div class="cred-text"><h4>TOEIC 950 คะแนน</h4><p>เคยผ่านสนามสอบจริง และเคยออกหนังสือแนวข้อสอบมาแล้ว</p></div></li>
+        <li class="credential-item"><div class="cred-icon ci-3" aria-hidden="true">📚</div><div class="cred-text"><h4>สอนนักเรียนหลายระดับ</h4><p>ตั้งแต่คนพื้นฐานอ่อนไปจนถึงคนที่มีพื้นฐานแน่น</p></div></li>
+        <li class="credential-item"><div class="cred-icon ci-4" aria-hidden="true">✍️</div><div class="cred-text"><h4>เขียนหนังสือ 20+ เล่ม</h4><p>เคยเป็นนักวิชาการที่เขียนหนังสือและออกข้อสอบให้ติวเตอร์ชื่อดัง</p></div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKS -->
+<section id="books" class="books" aria-label="ตัวอย่างหนังสือและข้อสอบที่เคยเขียน">
+  <div class="section-header reveal">
+    <div class="section-label">Portfolio</div>
+    <h2 class="section-title">ตัวอย่างผลงานหนังสือ</h2>
+    <p class="section-desc">หนังสือ (บางส่วน) ที่เคยเขียน</p>
+  </div>
+  <div class="books-grid">
+
+    <article class="book-card glass reveal">
+      <div class="book-cover bcov-green"><span class="bc-series">Grammar</span><span class="bc-title">Grammar Detective</span><span class="bc-sub">สืบสวนสนุก เข้าใจไวยากรณ์</span></div>
+      <div class="book-meta"><h4>Grammar Detective</h4><p>ปูพื้นฐานแกรมมาร์แบบสืบสวน เข้าใจโครงสร้างจริง</p></div>
+      <a class="book-buy" href="https://www.opendurian.com/store/grammar-detective/" target="_blank" rel="noopener noreferrer">ดูหนังสือ →</a>
+    </article>
+
+    <article class="book-card glass reveal">
+      <div class="book-cover bcov-blue"><span class="bc-series">Vocab</span><span class="bc-title">Vocab Tempo</span><span class="bc-sub">500 ศัพท์จำชิล แบบไม่ต้องท่อง</span></div>
+      <div class="book-meta"><h4>Vocab Tempo</h4><p>จำศัพท์ 500 คำผ่านกลอน ไม่ต้องนั่งท่อง</p></div>
+      <a class="book-buy" href="https://www.opendurian.com/store/vocab-tempo/" target="_blank" rel="noopener noreferrer">ดูหนังสือ →</a>
+    </article>
+
+    <article class="book-card glass reveal">
+      <div class="book-cover bcov-dark"><span class="bc-series">Vocab</span><span class="bc-title">เก่งศัพท์ 3,000 คำ</span><span class="bc-sub">จำง่ายด้วย 2 เทคนิคที่ต่างกัน</span></div>
+      <div class="book-meta"><h4>เก่งศัพท์ 3,000 คำ จำง่าย</h4><p>จำคำศัพท์ Oxford 3,000 คำได้แบบไม่ต้องท่อง</p><div class="book-vols"><span>ผ่านเรื่องหลอน</span><span>ผ่านกลอนคล้องจอง</span></div></div>
+      <a class="book-buy" href="https://www.opendurian.com/store/3000-vocab-with-scary-stories/" target="_blank" rel="noopener noreferrer">ดูหนังสือ →</a>
+    </article>
+
+    <article class="book-card glass reveal">
+      <div class="book-cover bcov-orange"><span class="bc-series">Speaking</span><span class="bc-title">Cover พูดมันส์</span><span class="bc-sub">1,000 ประโยค</span></div>
+      <div class="book-meta"><h4>Cover พูดมันส์ 1,000 ประโยค</h4><p>ประโยคพูดจริงแยกตามหมวด</p><div class="book-vols"><span>การทำงาน</span><span>การท่องเที่ยว</span><span>ชวนเพื่อนต่างชาติคุย</span></div></div>
+      <a class="book-buy" href="https://www.opendurian.com/store/conver-boxset-4/" target="_blank" rel="noopener noreferrer">ดูหนังสือ →</a>
+    </article>
+
+    <article class="book-card glass reveal">
+      <div class="book-cover bcov-pink"><span class="bc-series">Speaking</span><span class="bc-title">Say It Like a Native</span><span class="bc-sub">พูดแบบฝรั่ง ใครฟังก็ดูโปร</span></div>
+      <div class="book-meta"><h4>Say It Like a Native</h4><p>ประโยคที่เจ้าของภาษาใช้จริง พูดได้เป็นธรรมชาติ</p><div class="book-vols"><span>Vol. 1</span><span>Vol. 2</span></div></div>
+      <a class="book-buy" href="https://www.opendurian.com/store/say-it-like-a-native-set/" target="_blank" rel="noopener noreferrer">ดูหนังสือ →</a>
+    </article>
+
+    <article class="book-card glass reveal">
+      <div class="book-cover bcov-teal"><span class="bc-series">Exam Prep</span><span class="bc-title">TOEIC Score Up</span><span class="bc-sub">อัปคะแนนอย่างเป็นระบบ</span></div>
+      <div class="book-meta"><h4>TOEIC Score Up</h4><p>ชุดหนังสือเตรียมสอบ TOEIC ครบทุกพาร์ท</p><div class="book-vols"><span>เล่ม 1</span><span>เล่ม 2</span><span>เล่ม 3</span><span>เล่ม 4</span></div></div>
+      <a class="book-buy" href="https://krudewstore.com/products/toeic_score_up" target="_blank" rel="noopener noreferrer">ดูหนังสือ →</a>
+    </article>
+
+    <article class="book-card glass reveal">
+      <div class="book-cover bcov-orange"><span class="bc-series">Exam Prep</span><span class="bc-title">สรุปแนวข้อสอบ A-Level ENG</span><span class="bc-sub">สอบเข้ามหาลัย TCAS</span></div>
+      <div class="book-meta"><h4>สรุปแนวข้อสอบ A-Level ENG</h4><p>หนังสือสอบเข้ามหาลัย A-Level TCAS สรุปแนวข้อสอบครบ</p></div>
+      <a class="book-buy" href="https://openduriantcas-krupone.myshopify.com/products/%E0%B8%AA%E0%B8%A3%E0%B8%B8%E0%B8%9B%E0%B9%81%E0%B8%99%E0%B8%A7%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%AA%E0%B8%AD%E0%B8%9A-a-level-eng-%E0%B8%AB%E0%B8%99%E0%B8%B1%E0%B8%87%E0%B8%AA%E0%B8%B7%E0%B8%AD%E0%B8%AA%E0%B8%AD%E0%B8%9A%E0%B9%80%E0%B8%82%E0%B9%89%E0%B8%B2%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%A5%E0%B8%B1%E0%B8%A2-a-level-tcas-opendurian-1" target="_blank" rel="noopener noreferrer">ดูหนังสือ →</a>
+    </article>
+
+    <article class="book-card glass reveal">
+      <div class="book-cover bcov-blue"><span class="bc-series">Foundation</span><span class="bc-title">แต่งประโยค</span><span class="bc-sub">เขียนประโยคให้ถูกหลัก</span></div>
+      <div class="book-meta"><h4>แต่งประโยค</h4><p>ฝึกประกอบประโยคภาษาอังกฤษอย่างเป็นขั้นตอน</p></div>
+      <a class="book-buy" href="https://krudewstore.com/products/%E0%B8%AB%E0%B8%99%E0%B8%B1%E0%B8%87%E0%B8%AA%E0%B8%B7%E0%B8%AD%E0%B8%9D%E0%B8%B6%E0%B8%81%E0%B9%81%E0%B8%95%E0%B9%88%E0%B8%87%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B9%82%E0%B8%A2%E0%B8%84%E0%B8%A0%E0%B8%B2%E0%B8%A9%E0%B8%B2%E0%B8%AD%E0%B8%B1%E0%B8%87%E0%B8%81%E0%B8%A4%E0%B8%A9%E0%B8%81%E0%B8%B1%E0%B8%9A%E0%B8%84%E0%B8%A3%E0%B8%B9%E0%B8%94%E0%B8%B4%E0%B8%A7-%E0%B9%80%E0%B8%A3%E0%B8%B4%E0%B9%88%E0%B8%A1%E0%B8%88%E0%B8%B2%E0%B8%81-0-%E0%B8%81%E0%B9%87%E0%B9%80%E0%B8%81%E0%B9%88%E0%B8%87%E0%B9%80%E0%B8%AD%E0%B8%87%E0%B9%84%E0%B8%94%E0%B9%89%E0%B8%8A%E0%B8%B1%E0%B8%A7%E0%B8%A3%E0%B9%8C-%E0%B9%80%E0%B8%A5%E0%B9%88%E0%B8%A1-1" target="_blank" rel="noopener noreferrer">ดูหนังสือ →</a>
+    </article>
+
+    <article class="book-card glass reveal">
+      <div class="book-cover bcov-green"><span class="bc-series">Boxset</span><span class="bc-title">Boxset ปูพื้นฐาน</span><span class="bc-sub">เริ่มจากศูนย์ให้แน่น</span></div>
+      <div class="book-meta"><h4>Boxset ปูพื้นฐาน</h4><p>ชุดรวมเริ่มต้นสำหรับพื้นฐานน้อย</p><div class="book-vols"><span>Grammar</span><span>แต่งประโยค</span><span>ฝึกสะกดคำ</span></div></div>
+      <a class="book-buy" href="https://www.opendurian.com/store/box-set-english-foundations/" target="_blank" rel="noopener noreferrer">ดูหนังสือ →</a>
+    </article>
+
+  </div>
+  <p class="books-note reveal">*ผลงานถูกจัดทำในฐานะนักวิชาการภายใต้สำนักพิมพ์และแบรนด์ติวเตอร์ที่ร่วมงาน</p>
+</section>
+
+<!-- COURSES -->
+<section id="courses" aria-label="คอร์สเรียนที่เปิดสอน">
+  <div class="section-header reveal">
+    <div class="section-label">Courses</div>
+    <h2 class="section-title">คอร์สที่เปิดสอน</h2>
+    <p class="section-desc">เลือกเรียนได้ตามความต้องการ หรือถ้าอยากเน้นทักษะไหนเป็นพิเศษ<br>ทักมาปรึกษาและให้ออกแบบบทเรียนให้ได้เลยครับ</p>
+  </div>
+  <div class="courses-grid">
+    <article class="course-card glass reveal"><span class="course-tag tag-exam">Exam Prep</span><div class="course-emoji" aria-hidden="true">🎯</div><h3>TGAT English</h3><p>เตรียมสอบ TGAT ภาษาอังกฤษ พร้อมเทคนิคทำข้อสอบ และฝึกทำโจทย์จริง</p><div class="course-tags"><span>เทคนิคทำข้อสอบ</span><span>ฝึกทำโจทย์</span><span>DEK68+</span></div></article>
+    <article class="course-card glass reveal"><span class="course-tag tag-exam">Exam Prep</span><div class="course-emoji" aria-hidden="true">📝</div><h3>A-Level English</h3><p>ติว A-Level ภาษาอังกฤษอย่างครบถ้วน ครอบคลุมทุกพาร์ท</p><div class="course-tags"><span>Reading</span><span>Vocabulary</span><span>Grammar</span></div></article>
+    <article class="course-card glass reveal"><span class="course-tag tag-exam">Exam Prep</span><div class="course-emoji" aria-hidden="true">💼</div><h3>TOEIC</h3><p>เจาะลึกทุก Part ของ TOEIC ทั้ง Listening & Reading ด้วยเทคนิคจากประสบการณ์จริง</p><div class="course-tags"><span>Listening</span><span>Reading</span><span>เทคนิคทำข้อสอบ</span></div></article>
+    <article class="course-card glass reveal"><span class="course-tag tag-skill">Skill Up</span><div class="course-emoji" aria-hidden="true">📖</div><h3>Grammar & Vocab</h3><p>ปูพื้นฐานแกรมมาร์และคำศัพท์ เรียนรู้อย่างเข้าใจ ไม่ต้องท่องจำ</p><div class="course-tags"><span>พื้นฐาน</span><span>ไม่ต้องท่องจำ</span><span>เข้าใจง่าย</span></div></article>
+    <article class="course-card glass reveal"><span class="course-tag tag-skill">Skill Up</span><div class="course-emoji" aria-hidden="true">🗣️</div><h3>Speaking, Listening & Writing</h3><p>ฝึกพูด ฟัง และเขียนภาษาอังกฤษ เพิ่มความมั่นใจในการสื่อสารจริง</p><div class="course-tags"><span>Speaking</span><span>Listening</span><span>Writing</span></div></article>
+    <article class="course-card glass reveal"><span class="course-tag tag-custom">Custom</span><div class="course-emoji" aria-hidden="true">✨</div><h3>Personalized</h3><p>ปรับเนื้อหาการเรียนให้เข้ากับความต้องการส่วนตัว เลือกได้เลยว่าอยากเน้นจุดไหน เพื่อผลลัพธ์ที่ตอบโจทย์ที่สุด</p><div class="course-tags"><span>เลือกเนื้อหาได้</span><span>โฟกัสถูกจุด</span><span>ยืดหยุ่น</span></div></article>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section id="pricing" aria-label="ค่าเรียน">
+  <div class="pricing-inner">
+    <div class="section-header reveal">
+      <div class="section-label">Pricing</div>
+      <h2 class="section-title">ค่าเรียน</h2>
+      <p class="section-desc">เลือกรูปแบบและเวลาเรียนที่ใช่ ตามไลฟ์สไตล์ที่ชอบได้เลย</p>
+    </div>
+    <div class="reveal">
+      <div class="pricing-tabs" role="tablist" aria-label="ประเภทการเรียน">
+        <button class="pricing-tab active" data-tab="online" role="tab" aria-selected="true" aria-controls="panel-online" id="tab-online">Online</button>
+        <button class="pricing-tab" data-tab="onsite" role="tab" aria-selected="false" aria-controls="panel-onsite" id="tab-onsite">On-site</button>
+      </div>
+
+      <div class="pricing-panel active" id="panel-online" role="tabpanel" aria-labelledby="tab-online">
+        <div class="pricing-grid pricing-grid-2">
+          <div class="price-card glass"><h3>Online — เรียนเดี่ยว</h3><p class="price-sub">ตัวต่อตัว ผ่าน Zoom / Google Meet</p><div class="price-amount">150–250 <span class="unit">บาท/ชม.</span></div><p class="price-note">ขึ้นอยู่กับระดับหรือเนื้อหาที่เรียน</p><ul class="price-features"><li>เรียนตัวต่อตัว ดูแลใกล้ชิด</li><li>ปรับเนื้อหาตามเป้าหมาย</li><li>เรียนจากที่ไหนก็ได้</li><li>มีเอกสารประกอบการเรียน</li></ul><a href="https://line.me/ti/p/~jasp.engtutor" class="price-btn price-btn-default" target="_blank" rel="noopener noreferrer">สอบถามเพิ่มเติม</a></div>
+          <div class="price-card glass featured"><div class="price-badge">แนะนำ</div><h3>Online — เรียนเป็นกลุ่ม</h3><p class="price-sub">เรียนเป็นกลุ่มคุ้มกว่า</p><div class="price-amount">ราคาพิเศษ</div><p class="price-note">ราคาพิเศษ (เริ่มต้น 150 หรือถูกกว่า)</p><ul class="price-features"><li>เรียนหลายคน ลดเพิ่ม</li><li>ยืดหยุ่นเลื่อนเวลาได้</li><li>เนื้อหาเดียวกัน คุณภาพเท่ากัน</li><li>เหมาะกับคนที่อยากเรียนกับเพื่อนกลุ่มใหญ่</li></ul><a href="https://line.me/ti/p/~jasp.engtutor" class="price-btn price-btn-accent" target="_blank" rel="noopener noreferrer">💬 ทักมาคุยกัน</a></div>
+        </div>
+      </div>
+
+      <div class="pricing-panel" id="panel-onsite" role="tabpanel" aria-labelledby="tab-onsite">
+        <div class="pricing-grid pricing-grid-2">
+          <div class="price-card glass"><h3>On-site — เรียนเดี่ยว</h3><p class="price-sub">นัดเจอที่เซ็นทรัลลาดพร้าว / แนวรถไฟฟ้า</p><div class="price-amount">300 <span class="unit">บาท/ชม.</span></div><p class="price-note">เซ็นทรัลลาดพร้าว / แนวรถไฟฟ้า / ละแวกใกล้เคียง</p><ul class="price-features"><li>เรียนตัวต่อตัว</li><li>ดูแลใกล้ชิด เช็กความเข้าใจจากรีแอ็กชันจริง</li><li>มีเอกสารประกอบการเรียน</li></ul><a href="https://line.me/ti/p/~jasp.engtutor" class="price-btn price-btn-default" target="_blank" rel="noopener noreferrer">สอบถามเพิ่มเติม</a></div>
+          <div class="price-card glass featured"><div class="price-badge">แนะนำ</div><h3>On-site — เรียนเป็นกลุ่ม</h3><p class="price-sub">นัดเจอที่เซ็นทรัลลาดพร้าว / แนวรถไฟฟ้า</p><div class="price-amount">ราคาพิเศษ</div><p class="price-note">ราคาพิเศษ (เริ่มต้น 200 หรือถูกกว่า)</p><ul class="price-features"><li>เรียนหลายคน ลดเพิ่ม</li><li>เหมาะกับคนที่อยากเรียนกับเพื่อน</li><li>ดูแลใกล้ชิด เช็กความเข้าใจจากรีแอ็กชันจริง</li></ul><a href="https://line.me/ti/p/~jasp.engtutor" class="price-btn price-btn-accent" target="_blank" rel="noopener noreferrer">💬 ทักมาคุยกัน</a></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LOCATION -->
+<section id="location" aria-label="สถานที่เรียน">
+  <div class="location-inner">
+    <div class="reveal">
+      <div class="section-label">Location</div>
+      <h2 class="section-title">สถานที่เรียน</h2>
+      <p class="section-desc">เลือกได้ตามความสะดวก ทั้งออนไลน์และออนไซต์</p>
+      <div class="location-options">
+        <div class="loc-option glass"><div class="loc-icon li-online" aria-hidden="true">💻</div><div class="loc-text"><h4>เรียนออนไลน์</h4><p>เรียนจากที่ไหนก็ได้ ผ่าน Zoom / Google Meet</p></div></div>
+        <div class="loc-option glass"><div class="loc-icon li-onsite" aria-hidden="true">📍</div><div class="loc-text"><h4>เซ็นทรัลลาดพร้าว</h4><p>นัดเรียนแถวเซ็นทรัลลาดพร้าว หรือละแวกใกล้เคียง</p></div></div>
+        <div class="loc-option glass"><div class="loc-icon li-bts" aria-hidden="true">🚆</div><div class="loc-text"><h4>แนวรถไฟฟ้า BTS / MRT</h4><p>สะดวกเดินทาง ตามแนวรถไฟฟ้า</p></div></div>
+      </div>
+    </div>
+    <div class="location-map-container reveal">
+      <iframe src="https://www.google.com/maps?q=Central%20Ladprao&output=embed" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="แผนที่เซ็นทรัลลาดพร้าว"></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" aria-label="คำถามที่พบบ่อย">
+  <div class="faq-inner">
+    <div class="section-header reveal">
+      <div class="section-label">FAQ</div>
+      <h2 class="section-title">คำถามที่พบบ่อย</h2>
+      <p class="section-desc">รวมคำถามยอดฮิตที่นักเรียนมักถาม</p>
+    </div>
+    <div class="reveal faq-grid">
+      <div class="faq-item glass">
+        <button class="faq-question" aria-expanded="false"><span>เรียนออนไลน์ใช้โปรแกรมอะไร?</span><div class="faq-chevron" aria-hidden="true">▼</div></button>
+        <div class="faq-answer" role="region"><div class="faq-answer-inner">เรียนผ่าน Zoom หรือ Google Meet ครับ แล้วแต่ความสะดวกของนักเรียน มีเอกสารส่งให้ก่อนเรียน และจดโน้ตสรุปส่งให้หลังเรียนทุกครั้ง</div></div>
+      </div>
+      <div class="faq-item glass">
+        <button class="faq-question" aria-expanded="false"><span>ต้องมีพื้นฐานก่อนมาเรียนไหม?</span><div class="faq-chevron" aria-hidden="true">▼</div></button>
+        <div class="faq-answer" role="region"><div class="faq-answer-inner">ไม่ต้องเลยครับ รับสอนตั้งแต่พื้นฐานศูนย์จนถึงขั้นสูง จะเริ่มจากการประเมินระดับก่อนแล้วค่อยปรับเนื้อหาให้เหมาะกับผู้เรียน</div></div>
+      </div>
+      <div class="faq-item glass">
+        <button class="faq-question" aria-expanded="false"><span>จ่ายค่าเรียนยังไง?</span><div class="faq-chevron" aria-hidden="true">▼</div></button>
+        <div class="faq-answer" role="region"><div class="faq-answer-inner">โอนผ่านบัญชีธนาคาร หรือ PromptPay ได้เลยครับ จ่ายก่อนเรียนเป็นรายครั้งหรือรายแพ็กเกจ แล้วแต่สะดวก ทักมาสอบถามรายละเอียดได้ครับ</div></div>
+      </div>
+      <div class="faq-item glass">
+        <button class="faq-question" aria-expanded="false"><span>เลื่อนหรือยกเลิกคลาสได้ไหม?</span><div class="faq-chevron" aria-hidden="true">▼</div></button>
+        <div class="faq-answer" role="region"><div class="faq-answer-inner">ได้ครับ ขอแจ้งล่วงหน้าอย่างน้อย 24 ชั่วโมงก่อนเวลาเรียน จะได้เลื่อนไปเรียนวันอื่นได้โดยไม่เสียค่าใช้จ่ายเพิ่มเติม</div></div>
+      </div>
+      <div class="faq-item glass">
+        <button class="faq-question" aria-expanded="false"><span>เรียนกี่ครั้งถึงจะเห็นผล?</span><div class="faq-chevron" aria-hidden="true">▼</div></button>
+        <div class="faq-answer" role="region"><div class="faq-answer-inner">ขึ้นอยู่กับเป้าหมายและพื้นฐานของแต่ละคนครับ โดยทั่วไปถ้าเตรียมสอบ TOEIC จะแนะนำเรียน 10-20 ชั่วโมง ส่วนพื้นฐานทั่วไปจะเห็นพัฒนาการได้ตั้งแต่ 5 ชั่วโมงแรก</div></div>
+      </div>
+      <div class="faq-item glass">
+        <button class="faq-question" aria-expanded="false"><span>เรียนวันไหนได้บ้าง?</span><div class="faq-chevron" aria-hidden="true">▼</div></button>
+        <div class="faq-answer" role="region"><div class="faq-answer-inner">เรียนได้ทุกวันครับ จันทร์-อาทิตย์ เวลาเรียนยืดหยุ่นได้ นัดเวลากันตอนที่สะดวกทั้งสองฝ่ายครับ ทักมาเช็คตารางได้เลย</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- CTA -->
+<section class="cta" id="contact" aria-label="ติดต่อเรา">
+  <div class="cta-card reveal">
+    <div class="cta-title">พร้อมอัปสกิลภาษาอังกฤษกันหรือยังครับ ✌️</div>
+    <p class="cta-desc">ยินดีให้คำปรึกษา คุยง่าย สบาย ๆ ไม่กดดันแน่นอน</p>
+    <div class="cta-buttons">
+      <a href="https://line.me/ti/p/~jasp.engtutor" class="btn-line" target="_blank" rel="noopener noreferrer" aria-label="ทักแชท LINE jasp.engtutor">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 5.82 2 10.5c0 2.93 1.82 5.51 4.55 7.13-.17.68-.65 2.5-.74 2.88-.12.49.18.48.38.35.15-.1 2.44-1.66 3.44-2.34.77.11 1.56.17 2.37.17 5.52 0 10-3.82 10-8.5S17.52 2 12 2z"/></svg>
+        ทักแชทเพื่อปรึกษาฟรี
+      </a>
+      <a href="https://calendar.app.google/62EBZurmPXbXkYJH7" class="btn-glass" target="_blank" rel="noopener noreferrer">📅 เช็กตารางเวลาเรียน</a>
+    </div>
+    <div class="contact-methods">
+      <span><svg class="line-mark" viewBox="0 0 40 24" aria-hidden="true"><rect width="40" height="24" rx="6" fill="currentColor"/><text x="20" y="16.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="800" fill="var(--bg)" letter-spacing="0.5">LINE</text></svg><strong>jasp.engtutor</strong></span>
+      <a href="https://instagram.com/nitineils" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg>nitineils</a>
+      <a href="tel:0825586239"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><line x1="10.5" y1="18" x2="13.5" y2="18"/></svg>082-558-6239</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer role="contentinfo"><p>© 2026 Jasp English Tutor • เรียนภาษาอังกฤษ เข้าใจง่าย ใช้ได้จริง</p></footer>
+
+</div>
+
+<script>
+// Theme toggle (light/dark) with persistence
+(function() {
+  const root = document.documentElement;
+  let saved;
+  try { saved = localStorage.getItem('jasp-theme'); } catch (e) {}
+  if (saved === 'dark') root.setAttribute('data-theme', 'dark');
+  const themeToggle = document.getElementById('themeToggle');
+  if (themeToggle) {
+    themeToggle.addEventListener('click', () => {
+      const isDark = root.getAttribute('data-theme') === 'dark';
+      if (isDark) { root.removeAttribute('data-theme'); }
+      else { root.setAttribute('data-theme', 'dark'); }
+      try { localStorage.setItem('jasp-theme', isDark ? 'light' : 'dark'); } catch (e) {}
+    });
+  }
+})();
+
+// Navbar scroll effect
+const nav = document.getElementById('navbar');
+window.addEventListener('scroll', () => nav.classList.toggle('scrolled', window.scrollY > 50), { passive: true });
+
+// Hamburger toggle with animation
+const toggle = document.getElementById('navToggle');
+const links = document.getElementById('navLinks');
+toggle.addEventListener('click', () => {
+  const isOpen = links.classList.toggle('open');
+  toggle.classList.toggle('active');
+  toggle.setAttribute('aria-expanded', isOpen);
+});
+
+// Smooth scroll with accessibility
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', (e) => {
+    e.preventDefault();
+    const id = a.getAttribute('href').slice(1);
+    const target = document.getElementById(id);
+    if (target) {
+      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      target.setAttribute('tabindex', '-1');
+      target.focus({ preventScroll: true });
+    }
+    links.classList.remove('open');
+    toggle.classList.remove('active');
+    toggle.setAttribute('aria-expanded', 'false');
+  });
+});
+
+// Pricing tabs with accessibility
+document.querySelectorAll('.pricing-tab').forEach(tab => {
+  tab.addEventListener('click', () => {
+    document.querySelectorAll('.pricing-tab').forEach(t => {
+      t.classList.remove('active');
+      t.setAttribute('aria-selected', 'false');
+    });
+    document.querySelectorAll('.pricing-panel').forEach(p => p.classList.remove('active'));
+    tab.classList.add('active');
+    tab.setAttribute('aria-selected', 'true');
+    document.getElementById('panel-' + tab.dataset.tab).classList.add('active');
+  });
+
+  tab.addEventListener('keydown', (e) => {
+    const tabs = Array.from(document.querySelectorAll('.pricing-tab'));
+    const index = tabs.indexOf(tab);
+    let newIndex;
+    if (e.key === 'ArrowRight') { newIndex = (index + 1) % tabs.length; }
+    else if (e.key === 'ArrowLeft') { newIndex = (index - 1 + tabs.length) % tabs.length; }
+    if (newIndex !== undefined) {
+      e.preventDefault();
+      tabs[newIndex].focus();
+      tabs[newIndex].click();
+    }
+  });
+});
+
+// FAQ Accordion with accessibility
+document.querySelectorAll('.faq-question').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const item = btn.closest('.faq-item');
+    const isOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item.open').forEach(openItem => {
+      if (openItem !== item) {
+        openItem.classList.remove('open');
+        openItem.querySelector('.faq-question').setAttribute('aria-expanded', 'false');
+      }
+    });
+    item.classList.toggle('open');
+    btn.setAttribute('aria-expanded', !isOpen);
+  });
+});
+
+// Intersection Observer for reveal animations
+const reveals = document.querySelectorAll('.reveal');
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach((entry, i) => {
+    if (entry.isIntersecting) {
+      setTimeout(() => entry.target.classList.add('visible'), i * 80);
+      observer.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.12 });
+reveals.forEach(el => observer.observe(el));
+
+// Close mobile menu when clicking outside
+document.addEventListener('click', (e) => {
+  if (!nav.contains(e.target) && links.classList.contains('open')) {
+    links.classList.remove('open');
+    toggle.classList.remove('active');
+    toggle.setAttribute('aria-expanded', 'false');
+  }
+});
+</script>
+</body>
+</html>
